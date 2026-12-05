@@ -1,7 +1,7 @@
 # Lab 1 — Threats vs. Vulnerabilities
 
-**Name:** _your name_
-**Class / ID:** _your class / student ID_
+**Name:** Muhammad Hayat Bin Abdullah
+**Class / ID:** L01-B03_52215226009
 **Course:** Vulnerability Analysis
 **Task:** Classify each scenario as a **Threat** or a **Vulnerability**, and explain why.
 
